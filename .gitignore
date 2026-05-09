@@ -1,0 +1,9 @@
+node_modules/
+.env
+data/audio/
+data/videos/
+data/thumbnails/
+logs/
+*.log
+graphify-out/
+

@@ -53,4 +53,4 @@ npm run status      # current queue and today's upload count
 
 ---
 
-> I build things like this for clients. If you want a custom AI automation, content pipeline, or Claude Code workflow — **[DM me on Reddit](https://reddit.com/u/hameezyaser)** or find me on Fiverr.
+> I build things like this for clients. If you want a custom AI automation, content pipeline, or Claude Code workflow — **[DM me on Reddit](https://reddit.com/u/Hameez786)** or find me on Fiverr.
